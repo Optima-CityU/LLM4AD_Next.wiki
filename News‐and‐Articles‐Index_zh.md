@@ -2,7 +2,7 @@
 
 今天，我们来深入聊聊平台的重要应用场景之一：「符号回归」。符号回归要解决的问题是：给你一堆输入输出的数值数据，能不能自动找到一个数学表达式，来既准确又简洁地描述这些数据背后隐藏的规律？
 
-<img src="https://mmbiz.qpic.cn/sz_mmbiz_jpg/ar5piaCsSaNiczc1Iu5563axxGu1ibvcYG4PlF66zRWuK1me2MWDnZPUHmWMNKYIQORI9qdNtLjEYxVBuiapSsZGRed6cVO8sPDST79yWTaqicBQ/0?wx_fmt=jpeg" width="600" height="auto" />
+<img src="https://github.com/user-attachments/assets/736aae2a-c0cc-4351-8585-b4bd358823de" width="600" height="auto" />
 
 - **发布时间**: 2026年7月6日
 - **标签**: 探索
