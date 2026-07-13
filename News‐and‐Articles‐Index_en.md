@@ -1,9 +1,20 @@
+## [Exploring LLM4AD_Next No.2 | Automatically Designing Combinatorial Optimization Heuristics with LLMs](https://mp.weixin.qq.com/s/gLlkIpWE1ZHo_2EBM6K8hw)
+
+Combinatorial optimization asks: faced with discrete decision variables and an exponential search space, how can we automatically design efficient heuristic algorithms? This article shows how LLM4AD_Next tackles it with an LLM-driven evolutionary search framework — the large language model proposes candidate algorithms, an automatic evaluator scores them objectively, and the loop iterates with survival of the fittest, using an Island GA (multi-island parallel genetic algorithm) to balance exploration and exploitation. You just describe your need in one sentence of natural language, and the platform automatically generates the evaluator, algorithm skeleton, and configuration, letting you watch the algorithm evolve generation by generation. Using the TSP (Traveling Salesman Problem) and CVRP (Capacitated Vehicle Routing Problem) as examples, the article illustrates the platform's general onboarding workflow, and highlights how the same "LLM + evolutionary computation" paradigm won the 2026 CVRPLib BKS Global Challenge, while offering both a command-line and a web-based way to get started.
+
+
+<img src="https://github.com/user-attachments/assets/ea0fa687-c2e2-4d43-b9b8-2eefdfc3c174" width="600" height="auto" />
+
+
+- **Published**: July 13, 2026
+
+---
+
 ## [Exploring LLM4AD_Next No.1 | Discovering Mathematical Formulas from Scientific Data](https://mp.weixin.qq.com/s/GZ-kfScXzpJZT1dE-6HIzg)
 
 Symbolic regression tackles a deceptively simple challenge: given a set of input–output data, can we automatically find a mathematical expression that describes the underlying pattern both accurately and concisely? This article shows how LLM4AD_Next tackles it with a two-level framework — the large language model designs the structure of the expression, while numerical optimization fits the constant coefficients. You just state your needs in natural language, and the platform searches out a formula that matches your data, along with a human-readable explanation rather than a black-box result. It further walks through two real research cases — airfoil parameterization enhancement (CST-LLM) and automatic turbulence-model correction (AutoTurb) — demonstrating the method's practical potential in engineering and scientific discovery, and offers both a command-line and a web-based way to get started.
 
 <img src="https://github.com/user-attachments/assets/e0cef40b-da31-4db6-8005-41b9fb39ee38" width="600" height="auto" />
-
 
 
 - **Published**: July 6, 2026
