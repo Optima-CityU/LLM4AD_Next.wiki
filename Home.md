@@ -8,7 +8,6 @@
 <img src="https://github.com/user-attachments/assets/fb7a4235-acc2-48ba-be87-f9ecc6828e09" />
 
 
-
 ## 项目简介
 
 **LLM4AD_Next** 是一个开源、模块化的自动算法设计平台，把**大语言模型（LLM）**与**进化计算**结合起来，自动完成算法的设计与优化。过去设计一个算法往往需要人工建模、反复编码与调参；而在 LLM4AD_Next 中，你只需用一句自然语言描述需求，平台便能自动完成算法设计、代码生成、评估与进化优化的完整闭环，并支持网页版全程可视化、内置 VSCode 随手改随手跑。
@@ -19,8 +18,8 @@
 
 我们会持续发布介绍平台能力与实战案例的文章，欢迎按语言查看：
 
-- 🇨🇳 **中文** → [[推文合集（中文）|News-and-Articles-Index_zn]]
-- 🇬🇧 **English** → [[Article Collection (EN)|News-and-Articles-Index_en]]
+- 🇨🇳 **中文** → [推文合集（中文）](https://github.com/Optima-CityU/LLM4AD_Next/wiki/News%E2%80%90and%E2%80%90Articles%E2%80%90Index_zh)
+- 🇬🇧 **English** → [Article Collection (EN)](https://github.com/Optima-CityU/LLM4AD_Next/wiki/News%E2%80%90and%E2%80%90Articles%E2%80%90Index_en)
 
 两个合集涵盖同一系列，包括：
 
