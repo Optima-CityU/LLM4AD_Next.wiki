@@ -1,11 +1,12 @@
-## [LLM4AD_Next 新功能：集成 FunSearch / ReEvo / EoH 等主流方法](https://mp.weixin.qq.com/s/zGtrIvNoqBiqE-tGwP8PNw)
+## [LLM4AD_Next 上新：三大顶会算法设计方法集成，交互式智能体功能升级](https://mp.weixin.qq.com/s/zGtrIvNoqBiqE-tGwP8PNw)
 
-LLM4AD_Next 在模块化组件的基础上，进一步把 FunSearch、ReEvo、EoH 等一批主流的自动算法设计方法集成进来，并在多个实际问题上得到应用与验证：在线装箱（Online Bin Packing）、旅行商问题的构造式启发式、带引导式局部搜索的 TSP 与流水车间调度（FSSP-GLS）、贝叶斯优化的采集函数设计等等。这些方法在平台上已不止"能用"，而是跑通并附有完整示例代码，可直接照着改套到自己的问题上。本文同步介绍平台最新能力，包括「改哪儿」自动推荐、演化树可视化与内置 VSCode 等，让你在一个统一基座上完成自动算法设计。
+LLM4AD_Next 迎来两项重要更新。其一，把近两年三篇顶会的自动算法设计方法作为标准编排器搬进平台——EoH（ICML 2024，Thought 与 Code 协同进化）、ReEvo（NeurIPS 2024，引入反思机制的进化搜索）、MCTS-AHD（ICML 2025，蒙特卡洛树搜索），改一行配置即可切换，在同样的问题、同样的评估标准下公平对比，为科研提供可信的对比基线。其二，升级了为用户搭建算法设计任务的交互式智能体：底层重构为具备自主决策与自我纠错能力的 Agent，大幅提升任务构建的成功率与稳定性；同时深度注入平台使用与算法设计的领域知识，能在构建过程中随时为你答疑、主动给出配置建议。本文详细介绍这两项更新，并提供网页版与命令行两种上手方式。
 
 <img src="https://github.com/user-attachments/assets/736aae2a-c0cc-4351-8585-b4bd358823de" width="600" height="auto" />
 
 - **发布时间**: 2026年7月23日
 - **来源**: 微信公众号--学习优化和基础模型
+
 
 ---
 
