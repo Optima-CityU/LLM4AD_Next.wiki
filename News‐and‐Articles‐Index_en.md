@@ -1,3 +1,14 @@
+## [LLM4AD_Next New Release: Three Top-Conference Algorithm Design Methods Integrated, Interactive Agent Upgraded](https://mp.weixin.qq.com/s/zGtrIvNoqBiqE-tGwP8PNw)
+
+LLM4AD_Next ships two major updates. First, three of the most representative automatic algorithm design methods from recent top conferences are integrated as standard orchestrators — EoH (ICML 2024, thought+code co-evolution), ReEvo (NeurIPS 2024, evolutionary search with a reflection mechanism), and MCTS-AHD (ICML 2025, Monte Carlo Tree Search). Switch between them with a single configuration field to compare them fairly under identical problems and evaluation standards, giving researchers a trustworthy baseline. Second, the interactive agent that builds algorithm design tasks for users has been upgraded: its core is rebuilt into an autonomous, self-correcting agent that greatly improves the success rate and stability of task construction, while being injected with deep domain knowledge of platform usage and algorithm design, so it can answer your questions and proactively suggest configurations throughout the build. This article walks through both updates and offers both a web-based and a command-line way to get started.
+
+<img src="https://github.com/user-attachments/assets/e66279ae-9b53-4e6a-ba14-c8e104e3819b" width="600" height="auto" />
+
+- **Published**: July 23, 2026
+
+---
+
+
 ## [Exploring LLM4AD_Next No.2 | Automatically Designing Combinatorial Optimization Heuristics with LLMs](https://mp.weixin.qq.com/s/gLlkIpWE1ZHo_2EBM6K8hw)
 
 Combinatorial optimization asks: faced with discrete decision variables and an exponential search space, how can we automatically design efficient heuristic algorithms? This article shows how LLM4AD_Next tackles it with an LLM-driven evolutionary search framework — the large language model proposes candidate algorithms, an automatic evaluator scores them objectively, and the loop iterates with survival of the fittest, using an Island GA (multi-island parallel genetic algorithm) to balance exploration and exploitation. You just describe your need in one sentence of natural language, and the platform automatically generates the evaluator, algorithm skeleton, and configuration, letting you watch the algorithm evolve generation by generation. Using the TSP (Traveling Salesman Problem) and CVRP (Capacitated Vehicle Routing Problem) as examples, the article illustrates the platform's general onboarding workflow, and highlights how the same "LLM + evolutionary computation" paradigm won the 2026 CVRPLib BKS Global Challenge, while offering both a command-line and a web-based way to get started.
