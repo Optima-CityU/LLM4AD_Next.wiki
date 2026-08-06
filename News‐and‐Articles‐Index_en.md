@@ -1,3 +1,16 @@
+## [LLM4AD_Next New Release: Memory Function Now Available, Turning Algorithm Design from "One-Shot Search" into "Continuous Accumulation"](WeChat link to be added)
+
+LLM4AD_Next now integrates a memory function, turning algorithm search from "one-shot search" into "continuous accumulation." This update is powered by Huawei Noah's Ark Lab's self-developed memory management platform MindMemOS — by decoupling memory from individual agents and modeling it with a unified "entity × property × time" structure, LLM4AD_Next's algorithm search process can truly persist, retrieve, and reuse historical experience. Two core changes: algorithm search now "reviews" itself — extracting "why it works" from good results and "don't do this again" from failures; project experience can be continuously accumulated — high-value conclusions are preserved in the project after user confirmation, serving the next task. The platform also offers a three-layer memory (task / project / global) to prevent experience "cross-contamination," along with two invocation modes (auto-recall and manual specification), plus full usage visualization to support reproduction, ablation, and controlled experiments.
+
+<img src="https://github.com/user-attachments/assets/e66279ae-9b53-4e6a-ba14-c8e104e3819b" width="600" height="auto" />
+
+- **Published**: Aug 5, 2026
+
+---
+
+
+
+
 ## [LLM4AD_Next New Release: Three Top-Conference Algorithm Design Methods Integrated, Interactive Agent Upgraded](https://mp.weixin.qq.com/s/zGtrIvNoqBiqE-tGwP8PNw)
 
 LLM4AD_Next ships two major updates. First, three of the most representative automatic algorithm design methods from recent top conferences are integrated as standard orchestrators — EoH (ICML 2024, thought+code co-evolution), ReEvo (NeurIPS 2024, evolutionary search with a reflection mechanism), and MCTS-AHD (ICML 2025, Monte Carlo Tree Search). Switch between them with a single configuration field to compare them fairly under identical problems and evaluation standards, giving researchers a trustworthy baseline. Second, the interactive agent that builds algorithm design tasks for users has been upgraded: its core is rebuilt into an autonomous, self-correcting agent that greatly improves the success rate and stability of task construction, while being injected with deep domain knowledge of platform usage and algorithm design, so it can answer your questions and proactively suggest configurations throughout the build. This article walks through both updates and offers both a web-based and a command-line way to get started.
