@@ -6,7 +6,7 @@
 </p>
 
 
-<img src="https://github.com/user-attachments/assets/e66279ae-9b53-4e6a-ba14-c8e104e3819b" width="600" height="auto" />
+<img src="https://github.com/user-attachments/assets/e66279ae-9b53-4e6a-ba14-c8e104e3819b" width="900" height="auto" />
 
 ## 项目简介
 
