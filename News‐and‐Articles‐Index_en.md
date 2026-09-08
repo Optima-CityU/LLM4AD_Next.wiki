@@ -1,3 +1,12 @@
+## [LLM4AD_Next New Release: Diverse Island GA Framework — Teaching Algorithms to "Specialize" and "Review" from Memory](https://mp.weixin.qq.com/s/cs-TWWLI1WYDx9agwSbT8g)
+
+LLM4AD_Next launches the **Diverse Island GA** framework, letting the search evolve on two axes at once. The first is "specialize": each island is kept as one of three long-lived personalities — exploitation, correction, and exploration — so that all branches don't crowd the same local optimum. The second is "review": verified successes and failures are distilled into task / project / global memory so that valuable directions don't have to be rediscovered from scratch. We ran it from zero on nine mathematical benchmarks (circle packing, rectangle packing, hexagon packing, max/min distance ratio, uncertainty inequality, autocorrelation inequalities, minimum overlap, Heilbronn triangle, etc.), and **led the published numbers from Google AlphaEvolve and Baidu LoongFlow on seven of them**. The article walks through two very different cases — packing 26 circles and bounding the Fourier sign-uncertainty inequality — to show how "specialize" and "review" close the loop, and reports a **~1.72%** gain when task memory is enabled under a tight 7-generation budget.
+
+- **Published**: Sep 7, 2026
+
+---
+
+
 ## [LLM4AD_Next New Release: Memory Function Now Available, Turning Algorithm Design from "One-Shot Search" into "Continuous Accumulation"](https://mp.weixin.qq.com/s/hHD_djOtwaTR7AZr4uIlBw)
 
 LLM4AD_Next now integrates a memory function, turning algorithm search from "one-shot search" into "continuous accumulation." This update is powered by Huawei Noah's Ark Lab's self-developed memory management platform MindMemOS — by decoupling memory from individual agents and modeling it with a unified "entity × property × time" structure, LLM4AD_Next's algorithm search process can truly persist, retrieve, and reuse historical experience. Two core changes: algorithm search now "reviews" itself — extracting "why it works" from good results and "don't do this again" from failures; project experience can be continuously accumulated — high-value conclusions are preserved in the project after user confirmation, serving the next task. The platform also offers a three-layer memory (task / project / global) to prevent experience "cross-contamination," along with two invocation modes (auto-recall and manual specification), plus full usage visualization to support reproduction, ablation, and controlled experiments.
