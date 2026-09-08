@@ -2,6 +2,9 @@
 
 LLM4AD_Next launches the **Diverse Island GA** framework, letting the search evolve on two axes at once. The first is "specialize": each island is kept as one of three long-lived personalities — exploitation, correction, and exploration — so that all branches don't crowd the same local optimum. The second is "review": verified successes and failures are distilled into task / project / global memory so that valuable directions don't have to be rediscovered from scratch. We ran it from zero on nine mathematical benchmarks (circle packing, rectangle packing, hexagon packing, max/min distance ratio, uncertainty inequality, autocorrelation inequalities, minimum overlap, Heilbronn triangle, etc.), and **led the published numbers from Google AlphaEvolve and Baidu LoongFlow on seven of them**. The article walks through two very different cases — packing 26 circles and bounding the Fourier sign-uncertainty inequality — to show how "specialize" and "review" close the loop, and reports a **~1.72%** gain when task memory is enabled under a tight 7-generation budget.
 
+<img src="https://github.com/user-attachments/assets/6ea863c9-c432-40fc-940d-1a34b6903ad7" width="600" height="auto" />
+
+
 - **Published**: Sep 7, 2026
 
 ---
