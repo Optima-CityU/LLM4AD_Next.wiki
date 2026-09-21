@@ -1,3 +1,16 @@
+## [LLM4AD_Next 上新：自动科研 + AI自主迭代进化算法，LLM4AD_Next 接入 AutoResearchClaw](https://mp.weixin.qq.com/s/Tst1gqtVdrwtLId5NPWAFg)
+
+我们把 LLM4AD_Next 接入了流行的开源自动科研系统 **AutoResearchClaw**（arXiv:2605.20025，star 数 14.5k）。AutoResearchClaw 输入一个科研想法即可自动完成文献检索、实验设计、代码编写、结果分析和论文生成（共 23 个阶段），但"能跑通"不等于"已经做得够好"——自动生成的算法往往还有明显改进空间。为此，在代码定稿前（第 13 步），LLM4AD_Next 会针对每个核心算法在 `EVOLVE_START/END` 标记范围内单独迭代演进，生成多个改进版本并用原实验的评测程序逐一验证：只有成绩确实更好的版本才替换原算法，没变好就保持原样并记录原因，结论写入 `stage-13/llm4ad_comparison.json` 供论文核对。在两类实验中，`cma_es` 平均改善 **49.18%**（修正了边界处理中"学的点"与"测的点"不一致的问题），两个排序算法 `ranknet_lite`、`listmle_lite` 分别改善 **3.66%** 和 **0.46%**；评测程序和数据全程不变，分数变化只能来自算法改进本身。
+
+<src="https://github.com/user-attachments/assets/fbcc00f0-8955-4f6a-b90f-654f371bd852" width="600" height="auto" />
+
+
+- **发布时间**: 2026年9月21日
+- **来源**: 学习优化和基础模型
+
+---
+
+
 ## [LLM4AD_Next上新：算法设计 Skill，用通用 Agent 快速复现各类算法设计框架](https://mp.weixin.qq.com/s/A_Du1SN1tLRJ3WEi6BA5_w?scene=1)
 
 会写代码不等于会设计算法：前者是在给定思路后把它实现出来，后者是从一片空白中想清楚该用什么思路求解。本篇推文中，我们把 EoH、FunSearch、ReEvo、MEoH、MOEA/D 等方法背后的设计方法论从各自的框架中抽出，提炼为可按需加载的**算法设计 Skill**——一份 Skill 讲清"核心机制是什么、什么设定下最有效、流程怎么走、最容易踩什么坑、什么迹象说明在收敛"，让 coding agent 自主选择、组合并执行合适的思路，而不必被绑定在单一方法的运行循环里。在 TSP 与 Bi-TSP 上的验证显示：方法被 agent 吸收为能力后，单目标 TSP 上三种方法均优于原生框架（FunSearch 提升约 **5.6%**），且**仅用约 20 次评估即超过原生框架跑满 500 次评估的结果**，评估次数少一个数量级以上；Bi-TSP 上 hypervolume 全面提升且标准差更小。由于评估才是自动算法设计真正昂贵的环节，这一差距意味着方法在评估预算受限的真实场景中变得高度可行。我们也希望由此走向一个开放的**算法设计 Hub**，让论文方法、专家经验与经典策略成为可积累、可传播、可复用的资产。
