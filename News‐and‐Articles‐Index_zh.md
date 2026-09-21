@@ -2,7 +2,7 @@
 
 我们把 LLM4AD_Next 接入了流行的开源自动科研系统 **AutoResearchClaw**（arXiv:2605.20025，star 数 14.5k）。AutoResearchClaw 输入一个科研想法即可自动完成文献检索、实验设计、代码编写、结果分析和论文生成（共 23 个阶段），但"能跑通"不等于"已经做得够好"——自动生成的算法往往还有明显改进空间。为此，在代码定稿前（第 13 步），LLM4AD_Next 会针对每个核心算法在 `EVOLVE_START/END` 标记范围内单独迭代演进，生成多个改进版本并用原实验的评测程序逐一验证：只有成绩确实更好的版本才替换原算法，没变好就保持原样并记录原因，结论写入 `stage-13/llm4ad_comparison.json` 供论文核对。在两类实验中，`cma_es` 平均改善 **49.18%**（修正了边界处理中"学的点"与"测的点"不一致的问题），两个排序算法 `ranknet_lite`、`listmle_lite` 分别改善 **3.66%** 和 **0.46%**；评测程序和数据全程不变，分数变化只能来自算法改进本身。
 
-<src="https://github.com/user-attachments/assets/fbcc00f0-8955-4f6a-b90f-654f371bd852" width="600" height="auto" />
+<img width="1000" height="600" alt="fig1_input_to_artifacts" src="https://github.com/user-attachments/assets/c65e75c5-e34f-4b5c-a255-00db4ab35c44" />
 
 
 - **发布时间**: 2026年9月21日
