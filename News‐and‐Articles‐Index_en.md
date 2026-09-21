@@ -2,7 +2,8 @@
 
 We integrated LLM4AD_Next into **AutoResearchClaw** (arXiv:2605.20025, 14.5k stars), a popular open-source automated research system that turns a research idea into literature search, experiment design, code, analysis, and a full paper across 23 stages. But "it runs" is not "it is good enough" — auto-generated algorithms often still have clear headroom. So before the code is finalized (step 13), LLM4AD_Next iteratively evolves each core algorithm inside its `EVOLVE_START/END` region, generating multiple improved versions and verifying each with the original experiment's own evaluation: only versions that genuinely score better replace the original, otherwise everything stays as it was and the reason is recorded in `stage-13/llm4ad_comparison.json` for the paper to cite. Across two experiment families, `cma_es` improved by **49.18%** on average (fixing a mismatch where the algorithm learned from pre-clipping points but was scored on post-clipping ones), and the two ranking algorithms `ranknet_lite` and `listmle_lite` improved by **3.66%** and **0.46%** — with the evaluation programs and data untouched, so the gains can only come from the algorithms themselves.
 
-<src="https://github.com/user-attachments/assets/136891e7-8477-4a67-868b-3086e47e3a1c" width="600" height="auto" />
+<img width="600" height="400" src="https://github.com/user-attachments/assets/78debfda-bea2-4441-ab2e-06c233926173" />
+
 
 
 - **Published**: Sep 21, 2026
