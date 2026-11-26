@@ -4,6 +4,8 @@ Good research is easy to produce and hard to trust — who gets to decide whethe
 
 <img width="600" height="400" src="https://github.com/user-attachments/assets/4affecca-1eb1-45fb-a2ea-9d7e57083ea5" />
 
+- **Published**: Nov. 20, 2026
+
 
 
 
