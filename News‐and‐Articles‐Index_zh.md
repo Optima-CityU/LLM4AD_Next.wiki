@@ -1,3 +1,11 @@
+## [AutoResearch Loop：一台机器做研究，另一台机器当裁判](https://mp.weixin.qq.com/s/6-ch3zKJkRmxDCxVcelR1A)
+
+做出来的研究到底好不好，谁说了算？AutoResearch Loop 是我们在 OpenLoopX 上线的自动科研新引擎，核心做法是把"做研究"和"判好坏"拆到两台互相看不见的机器上：Worker 负责提想法、写代码、跑实验并交付成果；Validator 维护一套 Worker 看不到、并随 Worker 能力提升不断扩充的隐藏测试集。Worker 每提交一次，Validator 就派审计智能体做作弊检查、按说明重跑现有测试、派生新测试和反馈泄漏检查，反馈只讲问题、不泄题；测试集只能加不能改，指标一律由脚本与 rubric 判定，任务在提交次数用完时结束。在 MLE-bench-Lite 的 11 个 Kaggle 竞赛任务上，AutoResearch Loop 有 7 个达到人类金牌水平，金牌率 **63.6%**（参与比较的 8 种方法中最高），平均排名 **2.82** 同样最好，其余 4 个任务中与金牌线最接近的差距仅 **0.11%**；在 FrontierScience 上，17 次迭代提交中综合得分由 **29.6%** 最高提升至 **56.3%**。目前已在 OpenLoopX 平台免费开放试用。
+
+<img width="600" height="400" src="https://github.com/user-attachments/assets/4affecca-1eb1-45fb-a2ea-9d7e57083ea5" />
+
+
+
 ## [LLM4AD_Next 上新：自动科研 + AI自主迭代进化算法，LLM4AD_Next 接入 AutoResearchClaw](https://mp.weixin.qq.com/s/Tst1gqtVdrwtLId5NPWAFg)
 
 我们把 LLM4AD_Next 接入了流行的开源自动科研系统 **AutoResearchClaw**（arXiv:2605.20025，star 数 14.5k）。AutoResearchClaw 输入一个科研想法即可自动完成文献检索、实验设计、代码编写、结果分析和论文生成（共 23 个阶段），但"能跑通"不等于"已经做得够好"——自动生成的算法往往还有明显改进空间。为此，在代码定稿前（第 13 步），LLM4AD_Next 会针对每个核心算法在 `EVOLVE_START/END` 标记范围内单独迭代演进，生成多个改进版本并用原实验的评测程序逐一验证：只有成绩确实更好的版本才替换原算法，没变好就保持原样并记录原因，结论写入 `stage-13/llm4ad_comparison.json` 供论文核对。在两类实验中，`cma_es` 平均改善 **49.18%**（修正了边界处理中"学的点"与"测的点"不一致的问题），两个排序算法 `ranknet_lite`、`listmle_lite` 分别改善 **3.66%** 和 **0.46%**；评测程序和数据全程不变，分数变化只能来自算法改进本身。
