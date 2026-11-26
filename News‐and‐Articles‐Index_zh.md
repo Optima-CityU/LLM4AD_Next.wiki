@@ -5,6 +5,10 @@
 <img width="600" height="400" src="https://github.com/user-attachments/assets/4affecca-1eb1-45fb-a2ea-9d7e57083ea5" />
 
 
+- **发布时间**: 2026年11月20日
+- **来源**: 学习优化和基础模型
+
+
 
 ## [LLM4AD_Next 上新：自动科研 + AI自主迭代进化算法，LLM4AD_Next 接入 AutoResearchClaw](https://mp.weixin.qq.com/s/Tst1gqtVdrwtLId5NPWAFg)
 
