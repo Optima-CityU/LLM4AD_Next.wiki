@@ -1,3 +1,14 @@
+## [LLM4AD Next 上新｜远程评估网关：让手机参与算法演化](https://mp.weixin.qq.com/s/dJ6JbxhoV1kOR9nO539umg)
+
+模型修改了一段手机图形代码并成功编译，画面是否仍然清晰、在目标手机上是否真的更快，仍要放回真机验证。LLM4AD Next 新增**远程评估网关**，把用户自己的 Android 手机接入算法演化：平台生成候选代码，运行在本地 PC 上的常驻网关负责编译、通过 ADB 部署并收集画面与计时，再把分数、诊断和附件返回平台。文章以 Filament v1.75.0 的移动端 EASU 超分程序为例，先用 FLIP 比较候选与原生参考图的平均误差和最差帧误差，再以原版/候选交替的四组配对测速、120 帧 GPU 耗时的中位数衡量性能；在标准或宽松画质门槛下，一份候选在一加 Ace 5 至尊版上取得 **17.08%** 的 GPU 整帧耗时改善，两个场景的 FLIP 平均误差和最差帧误差均低于原版，案例也在 Google Pixel 8 上通过 USB 验证。用户可通过一条 CLI 命令和 Docker 启动网关，手机无需 root；网页发起演化、本地保留评估脚本与数据的模式，以及协助 Codex / Claude Code 生成可导入 ZIP 项目包的 cloud-package Skill 也已提供。
+
+<img width="600" height="400" src="https://github.com/user-attachments/assets/8763b46f-24f2-453b-8744-774592afee4c" />
+
+
+- **发布时间**: 2026年12月21日
+- **来源**: 学习优化和基础模型
+
+
 ## [AutoResearch Loop：一台机器做研究，另一台机器当裁判](https://mp.weixin.qq.com/s/6-ch3zKJkRmxDCxVcelR1A)
 
 做出来的研究到底好不好，谁说了算？AutoResearch Loop 是我们在 OpenLoopX 上线的自动科研新引擎，核心做法是把"做研究"和"判好坏"拆到两台互相看不见的机器上：Worker 负责提想法、写代码、跑实验并交付成果；Validator 维护一套 Worker 看不到、并随 Worker 能力提升不断扩充的隐藏测试集。Worker 每提交一次，Validator 就派审计智能体做作弊检查、按说明重跑现有测试、派生新测试和反馈泄漏检查，反馈只讲问题、不泄题；测试集只能加不能改，指标一律由脚本与 rubric 判定，任务在提交次数用完时结束。在 MLE-bench-Lite 的 11 个 Kaggle 竞赛任务上，AutoResearch Loop 有 7 个达到人类金牌水平，金牌率 **63.6%**（参与比较的 8 种方法中最高），平均排名 **2.82** 同样最好，其余 4 个任务中与金牌线最接近的差距仅 **0.11%**；在 FrontierScience 上，17 次迭代提交中综合得分由 **29.6%** 最高提升至 **56.3%**。目前已在 OpenLoopX 平台免费开放试用。
